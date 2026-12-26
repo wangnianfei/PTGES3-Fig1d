@@ -4,6 +4,12 @@ Supporting material for the authors’ review of the paired tissue microarray co
 
 **Status.** This collection documents a proposed correction to the quantitative panel. The authors identified a match between a sequence of original tumor scores and random-number generator output. The historical scores are included for transparency and should not be used as measurements of staining. The new analysis uses H-scores derived from the archived images.
 
+## View the scoring report
+
+[Browse all 18 pages](report/README.md) · [Download the original PDF](https://raw.githubusercontent.com/wangnianfei/PTGES3-Fig1d/ea8aa2ca729f41a003b48073833fff9e39767712/TMA_self_test_graph.pdf) · [Whole-slide scan and field coordinates](https://github.com/wangnianfei/PTGES3-Fig1d/releases/tag/wsi-v1)
+
+If GitHub cannot display the full PDF, use the page images or the three six-page PDFs in the [report index](report/README.md#smaller-pdf-files).
+
 ## Files
 
 | File | Purpose |
@@ -11,7 +17,7 @@ Supporting material for the authors’ review of the paired tissue microarray co
 | [TMA_original_images](TMA_original_images/) | 175 JPEG images, one per available tissue core, named by array position. These are image exports, not native whole-slide scanner files. |
 | [TMA_original_test_data.xlsx](TMA_original_test_data.xlsx) | Historical score extract for 87 records. The first two columns identify the tumor and adjacent cores. The p23_t and p23_n columns contain their historical scores. |
 | [Fig1d_in_paper.tif](Fig1d_in_paper.tif) | Reference plot for the historical comparison of 87 pairs. Only the quantitative panel is shown. |
-| [TMA_self_test_graph.pdf](TMA_self_test_graph.pdf) | Illustrated 18-page report covering all 90 planned pairs. It shows available images, per-core measurements and missing positions. |
+| [TMA_self_test_graph.pdf](https://raw.githubusercontent.com/wangnianfei/PTGES3-Fig1d/ea8aa2ca729f41a003b48073833fff9e39767712/TMA_self_test_graph.pdf) | Illustrated 18-page report covering all 90 planned pairs. It shows available images, per-core measurements and missing positions. |
 | [TMA_self_test_data.xlsx](TMA_self_test_data.xlsx) | Reanalysis workbook with the 86 complete pairs, all 180 array positions, the 90-pair overview and summary statistics. |
 | [Fig1d_corrected.tif](Fig1d_corrected.tif) | Proposed replacement plot for the paired comparison of H-scores in 86 complete pairs. |
 
