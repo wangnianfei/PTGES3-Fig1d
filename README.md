@@ -6,9 +6,9 @@ Supporting material for the authors’ review of the paired tissue microarray co
 
 ## View the scoring report
 
-[Browse all 18 pages](report/README.md) · [Download the original PDF](https://raw.githubusercontent.com/wangnianfei/PTGES3-Fig1d/ea8aa2ca729f41a003b48073833fff9e39767712/TMA_self_test_graph.pdf) · [Whole-slide scan and field coordinates](https://github.com/wangnianfei/PTGES3-Fig1d/releases/tag/wsi-v1)
+[Open the lightweight PDF](TMA_self_test_graph.pdf) · [Browse individual pages](report/README.md) · [Download the original PDF](https://raw.githubusercontent.com/wangnianfei/PTGES3-Fig1d/ea8aa2ca729f41a003b48073833fff9e39767712/TMA_self_test_graph.pdf) · [Whole-slide scan and field coordinates](https://github.com/wangnianfei/PTGES3-Fig1d/releases/tag/wsi-v1)
 
-If GitHub cannot display the full PDF, use the page images or the three six-page PDFs in the [report index](report/README.md#smaller-pdf-files).
+The lightweight PDF uses lower-resolution images for browsing. For detailed inspection, use the unchanged original in the `original` folder or the [three six-page PDFs](report/README.md#smaller-pdf-files).
 
 ## Files
 
@@ -17,7 +17,8 @@ If GitHub cannot display the full PDF, use the page images or the three six-page
 | [TMA_original_images](TMA_original_images/) | 175 JPEG images, one per available tissue core, named by array position. These are image exports, not native whole-slide scanner files. |
 | [TMA_original_test_data.xlsx](TMA_original_test_data.xlsx) | Historical score extract for 87 records. The first two columns identify the tumor and adjacent cores. The p23_t and p23_n columns contain their historical scores. |
 | [Fig1d_in_paper.tif](Fig1d_in_paper.tif) | Reference plot for the historical comparison of 87 pairs. Only the quantitative panel is shown. |
-| [TMA_self_test_graph.pdf](https://raw.githubusercontent.com/wangnianfei/PTGES3-Fig1d/ea8aa2ca729f41a003b48073833fff9e39767712/TMA_self_test_graph.pdf) | Illustrated 18-page report covering all 90 planned pairs. It shows available images, per-core measurements and missing positions. |
+| [TMA_self_test_graph.pdf](TMA_self_test_graph.pdf) | Browser copy with the same text and all 175 fields. Images are downsampled for display. |
+| [original/TMA_self_test_graph.pdf](https://raw.githubusercontent.com/wangnianfei/PTGES3-Fig1d/ea8aa2ca729f41a003b48073833fff9e39767712/TMA_self_test_graph.pdf) | Illustrated 18-page report covering all 90 planned pairs. It shows available images, per-core measurements and missing positions. |
 | [TMA_self_test_data.xlsx](TMA_self_test_data.xlsx) | Reanalysis workbook with the 86 complete pairs, all 180 array positions, the 90-pair overview and summary statistics. |
 | [Fig1d_corrected.tif](Fig1d_corrected.tif) | Proposed replacement plot for the paired comparison of H-scores in 86 complete pairs. |
 
@@ -39,4 +40,4 @@ Rscript --vanilla verify_Fig1d.R
 
 The [script](verify_Fig1d.R) checks the core identifiers, pairings, workbook scores and image filenames, then repeats the statistical comparisons. It starts from the recorded H-scores. It does not compute scores from pixels or assess survival outcomes.
 
-[SHA256SUMS.txt](SHA256SUMS.txt) lists checksums for the six sets of source materials and the verification script. To verify them on macOS, run `shasum -a 256 -c SHA256SUMS.txt` in the same folder.
+[SHA256SUMS.txt](SHA256SUMS.txt) lists checksums for the source materials, browser PDF and verification script. To verify them on macOS, run `shasum -a 256 -c SHA256SUMS.txt` in the same folder.
